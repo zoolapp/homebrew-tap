@@ -1,6 +1,6 @@
 cask "aime" do
-  version "0.1.12"
-  sha256 "a1e1c09112c6a339d7af59ab57465f7151dc8decc84e499a7ef1bb633ef792b6"
+  version "0.1.13"
+  sha256 "97669162e351c9662b5b364b185261e0ccec8d90d7c50484340c51d146dd5794"
 
   url "https://get.zool.app/aime/#{version}/AIME-#{version}.pkg"
   name "AIME"
